@@ -1,4 +1,4 @@
-## Hi, I'm David 👋
+## Hi, I'm Davit 👋
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-005571?style=flat-square&logo=python&logoColor=white)
@@ -16,6 +16,7 @@
 > Outside of work, I maintain a home server that serves as a playground for experimenting with new tools and ideas. I continuously learn, test approaches, review code designs, take courses, create pet projects and look for more ways to deepen my knowledge.
 
 ## Current Projects
+- ⚔️ **[Personal Page](https://prep.schwifter.dev/)** - Cozy tavern prep board for coordinating raid rosters, consumables, and assignments in real time
 - ⌚ **GitHub Workflow Dispatcher (Private)** - Distributed dispatching and scheduling platform running ~30 workflows an average of 10,000 times monthly across 30 servers to replace unreliable GitHub Actions native cron schedules; built with FastAPI, APScheduler, SQLite, React 19, and Docker, featuring token bucket rate limiting with jitter, a management dashboard, and a FastMCP server for AI agent workflow automation
 - 📈 **Investments Manager (Private for now)** - Tracks and analyzes investments with dynamic data querying and an integrated AI assistant
 - 🤖 **Jeka (Private for now)** - ESP32-S3 programmed to act as an AI-powered family robot with various sensors
@@ -31,7 +32,7 @@
 - 🤖 **Home Server Automation (Private for now)** - Ansible scrips for managing home server
 
 # Connect
-[![Page](https://img.shields.io/badge/-datogoglidze-181717?style=flat-square&logo=startpage&logoColor=white)](https://datogoglidze.github.io/)
+[![Page](https://img.shields.io/badge/-datogoglidze-181717?style=flat-square&logo=startpage&logoColor=white)](https://schwifter.dev/)
 [![X](https://img.shields.io/badge/-schwifterpickle-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/schwifterpickle)
 [![LinkedIn](https://img.shields.io/badge/-in_d--goglidze-0077B5?style=flat-square)](https://www.linkedin.com/in/d-goglidze/)
 [![Steam](https://img.shields.io/badge/-pickle__22-182636?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/id/pickle_22/)
